@@ -1,0 +1,55 @@
+{
+  "session_id": "demo-siswa-01",
+  "interactions": [
+    {
+      "interaction_id": "i0",
+      "text": "Grafik ini menunjukkan penjualan setiap bulan.",
+      "visualization": {
+        "mark": "bar",
+        "encoding": {
+          "x": {"field": "bulan", "type": "ordinal"},
+          "y": {"field": "penjualan", "type": "quantitative"},
+          "color": {"field": "bulan"}
+        },
+        "data": {"values": [
+          {"bulan": "Jan", "penjualan": 10}, {"bulan": "Feb", "penjualan": 14},
+          {"bulan": "Mar", "penjualan": 9}, {"bulan": "Apr", "penjualan": 18}
+        ]}
+      },
+      "behavior": {"hints": 3, "revisions": 0, "time_on_task": 40, "clicks": 12,
+                   "chart_type_changes": 2, "idle_ratio": 0.4},
+      "context": {"topic": 1, "difficulty": 0, "task": 0}
+    },
+    {
+      "interaction_id": "i1",
+      "text": "Saya membandingkan penjualan antar bulan: April paling tinggi dan Maret paling rendah.",
+      "visualization": {
+        "title": "Penjualan per bulan",
+        "mark": "bar",
+        "encoding": {
+          "x": {"field": "bulan", "title": "Bulan", "sort": "-y"},
+          "y": {"field": "penjualan", "title": "Penjualan (unit)"}
+        }
+      },
+      "behavior": {"hints": 1, "revisions": 2, "time_on_task": 95, "clicks": 20,
+                   "chart_type_changes": 1, "idle_ratio": 0.15, "seconds_since_previous": 60},
+      "context": {"topic": 1, "difficulty": 1, "task": 1}
+    },
+    {
+      "interaction_id": "i2",
+      "text": "Menurut saya grafik garis lebih tepat untuk tren karena kenaikan April terlihat jelas, sehingga saya menyimpulkan ada pola musiman.",
+      "visualization": {
+        "title": "Tren penjualan Januari-April",
+        "layer": [
+          {"mark": "line", "encoding": {
+            "x": {"field": "bulan", "title": "Bulan"},
+            "y": {"field": "penjualan", "title": "Penjualan (unit)"}}},
+          {"mark": "text", "encoding": {"text": {"field": "penjualan"}}}
+        ]
+      },
+      "behavior": {"hints": 0, "revisions": 3, "time_on_task": 180, "clicks": 25,
+                   "chart_type_changes": 1, "idle_ratio": 0.05, "seconds_since_previous": 120},
+      "context": {"topic": 1, "difficulty": 2, "task": 2}
+    }
+  ]
+}

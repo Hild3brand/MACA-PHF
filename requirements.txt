@@ -1,0 +1,9 @@
+# Dependensi inti (cukup untuk train MACA-PHF, predict, dan serve API)
+torch>=2.1
+numpy>=1.24
+scikit-learn>=1.3
+scipy>=1.10
+pandas>=2.0
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.5

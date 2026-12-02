@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Experiment tracking & cache
+mlruns/
+mlartifacts/
+.cache/
+hf_cache/
+
+# Checkpoint: simpan hanya checkpoint resmi yang kecil
+checkpoints/*
+!checkpoints/maca_m4.pt
+!checkpoints/.gitkeep
+
+# Hasil sementara dari quickstart / percobaan lokal
+results/quickstart.csv
+results/experiment.csv
+results/smoke.csv

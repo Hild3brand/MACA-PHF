@@ -1,0 +1,6 @@
+# Opsional: hanya untuk `maca roberta` (XLM-RoBERTa) dan tracking MLflow
+-r requirements.txt
+transformers>=4.40
+sentencepiece
+protobuf
+mlflow

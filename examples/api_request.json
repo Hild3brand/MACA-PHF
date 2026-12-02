@@ -1,0 +1,16 @@
+{
+  "session_id": "demo-api",
+  "interaction_id": "i0",
+  "text": "Saya membandingkan penjualan antar bulan: April paling tinggi.",
+  "visualization": {
+    "title": "Penjualan per bulan",
+    "mark": "bar",
+    "encoding": {
+      "x": {"field": "bulan", "title": "Bulan"},
+      "y": {"field": "penjualan", "title": "Penjualan"}
+    }
+  },
+  "behavior": {"hints": 1, "revisions": 2, "time_on_task": 95, "clicks": 20,
+               "chart_type_changes": 1, "idle_ratio": 0.15},
+  "context": {"topic": 1, "difficulty": 1, "task": 1}
+}
