@@ -33,7 +33,7 @@ state kognitif `z_t` per sesi, dan bobot *gating* menunjukkan modality mana yang
 ### Cara cepat (skrip otomatis)
 
 ```bash
-git clone https://github.com/<username>/MACA-PHF.git
+git clone https://github.com/Hild3brand/MACA-PHF.git
 cd MACA-PHF
 ```
 
